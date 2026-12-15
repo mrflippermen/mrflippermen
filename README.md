@@ -138,3 +138,7 @@ Research is intended for authorized environments, responsible disclosure and def
 <p align="center"><sub>🔴 Vivimos para el Rojo, protegemos en Azul · 🎮 <i>"Wake me... when you need me."</i> — Spartan-117 · 🏔️ hecho en <b>Loja, Ecuador</b> 🇪🇨</sub></p>
 
 <p align="center"><img alt="views" src="https://komarev.com/ghpvc/?username=mrflippermen&style=flat-square&color=39FF14&label=PROFILE+VIEWS"></p>
+
+## Project maintenance standards
+
+Public projects are documented with scope, architecture where verified, prerequisites, evidence of testing, limitations and attribution. Research materials remain subject to authorization and disclosure rules. Repository metrics are not a substitute for reproducibility or independent review. The portfolio links to public projects only; private materials remain private.
