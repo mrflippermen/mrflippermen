@@ -7,6 +7,14 @@
 <!-- ===================== HERO BANNER ===================== -->
 <img alt="Flipper — Esteban Jiménez · Red Team Operator" src="https://raw.githubusercontent.com/mrflippermen/mrflippermen/main/banner.gif?v=2" width="100%">
 
+# FLIPPERMEN — Cybersecurity Research & Engineering
+
+**Esteban Jiménez** · Security research · Engineering · Technical education
+
+[Portfolio ES/EN](https://mrflippermen.github.io/) · [GitHub projects](https://github.com/mrflippermen?tab=repositories)
+
+My public portfolio focuses on cybersecurity, defensive engineering, risk management and responsible research. Academic exercises and private research materials remain outside the public portfolio.
+
 <!-- ===================== TYPING ===================== -->
 <p align="center">
   <a href="https://git.io/typing-svg">
