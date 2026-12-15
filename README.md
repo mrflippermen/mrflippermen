@@ -10,7 +10,7 @@
 <!-- ===================== TYPING ===================== -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img alt="roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3600&pause=900&color=39FF14&center=true&vCenter=true&width=880&lines=Cybersecurity+Analyst+%C2%B7+Red+Team+%2F+Pentester;HTB+Grandmaster+%E2%80%94+%231+Ecuador+%7C+Top+21+World;CPTS+%C2%B7+CARTS+%C2%B7+CBTeamer+%C2%B7+CRTS;Cap.+CyberFlippers+%7C+Sec+infra+%40+Lib%C3%A9lula+Soft;All+6+Pro+Labs+%2B+all+Fortresses+PWNED;From+Loja+%E2%86%92+Quito%2C+Ecuador+%F0%9F%87%AA%F0%9F%87%A8;Wake+me...+when+you+need+me.">
+    <img alt="roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3600&pause=900&color=39FF14&center=true&vCenter=true&width=880&lines=Cybersecurity+Analyst+%C2%B7+Red+Team+%2F+Pentester;HTB+Grandmaster+%E2%80%94+%231+Ecuador+%7C+Top+21+World;CPTS+%C2%B7+CARTS+%C2%B7+CBTeamer+%C2%B7+CRTS;Cap.+CyberFlippers+%7C+Security+Research;All+6+Pro+Labs+%2B+all+Fortresses+PWNED;From+Loja+%E2%86%92+Quito%2C+Ecuador+%F0%9F%87%AA%F0%9F%87%A8;Wake+me...+when+you+need+me.">
   </a>
 </p>
 
@@ -24,6 +24,18 @@
 </p>
 
 <br>
+
+
+<!-- ===================== PORTFOLIO ===================== -->
+## Research & portfolio / Investigación y portafolio
+
+**[Visit my bilingual cybersecurity portfolio →](https://mrflippermen.github.io/)** · [Español](https://mrflippermen.github.io/es/) · [English](https://mrflippermen.github.io/en/)
+
+- [CyberRisk 360](https://github.com/mrflippermen/proyecto-integrador-grc360) — cyber risk management and security governance.
+- [SIEM Lab](https://github.com/mrflippermen/siem-attack-lab) — isolated educational environment for detection engineering and security monitoring.
+- [Hack The Box profile](https://app.hackthebox.com/users/2117389) — current platform achievements and activity.
+
+Research is intended for authorized environments, responsible disclosure and defensive education. Historical achievements are snapshots, not live rankings.
 
 <!-- ===================== ARSENAL ===================== -->
 ## `$ cat arsenal.txt`
@@ -44,6 +56,8 @@
 
 <!-- ===================== HTB ===================== -->
 ## `$ hackthebox --stats`
+
+> Historical snapshot — see the linked HTB profile for current figures.
 
 <div align="center">
 
