@@ -4,30 +4,41 @@
 </picture>
 <br><br>
 
-[**Portafolio**](https://mrflippermen.github.io/es/) · [Writeups](https://mrflippermen.github.io/es/writeups/) · [English](https://mrflippermen.github.io/en/)
+**Si una transferencia exige dos firmas, ¿cómo compruebas que son de dos personas distintas?**
 
-Soy **Esteban Jiménez**. Trabajo en Red Team y me especializo en Active Directory, aplicaciones web y APIs. En banca y telecomunicaciones he evaluado qué datos puede consultar cada usuario y cómo se autorizan las transacciones.
+En Red Team me gusta partir de una regla como esa y seguir el rastro de los permisos. A veces la respuesta está en un rol de la aplicación. Otras, en un grupo anidado de **Active Directory**, mi especialidad.
 
-En mis [notas de laboratorio](https://mrflippermen.github.io/es/writeups/) documento cómo paso de una hipótesis a la evidencia y qué señales puede buscar el equipo de defensa.
+En **Telefónica Ecuador** evalué APIs REST y SOAP. Después, en **Libélula Soft**, puse en marcha las pruebas de Red Team en aplicaciones bancarias.
 
-## Hack The Box
+[Trayectoria](https://mrflippermen.github.io/es/about/) · [Writeups](https://mrflippermen.github.io/es/writeups/) · [Credenciales](https://mrflippermen.github.io/es/certs/) · [English](https://mrflippermen.github.io/en/)
 
-<a href="https://app.hackthebox.com/users/2117389"><img align="right" width="112" src="assets/htb-2026.webp" alt="FLIPPERMEN, Top 19 mundial de Hack The Box en diciembre de 2026"></a>
+## <img src="assets/01.svg" width="49" alt=""> Proyectos
 
-En diciembre de 2026 alcancé el **Top 19 mundial** y el **primer puesto en Ecuador** con rango Grandmaster en [Hack The Box](https://app.hackthebox.com/users/2117389).
+**[BloodHound Parser](https://github.com/mrflippermen/BloodHound-Parser)** &nbsp; `Python` `AD`<br>
+Para revisar qué permisos hereda una cuenta de sus grupos, escribí un analizador que funciona sin conexión. Todo cabe en un archivo de Python.
 
-Soy capitán de [CyberFlippers](https://mrflippermen.github.io/es/cyberflipper/). Con mi equipo universitario alcancé el **Top 6 mundial** en el University CTF 2025.
+**[SIEM Lab](https://github.com/mrflippermen/siem-attack-lab)** &nbsp; `Docker` `Elastic`<br>
+Monté un CTF que puedes jugar dos veces. Primero buscas la *flag*. Luego abres Kibana y [reconstruyes tu propia partida](https://mrflippermen.github.io/es/writeups/2026-09-24-siem-attack-lab-blue-team/) a partir de los registros del servidor.
 
-[6 Fortresses](https://mrflippermen.github.io/es/certs/#fortresses) · [6 Pro Labs](https://mrflippermen.github.io/es/certs/#pro-labs) · [Credenciales](https://mrflippermen.github.io/es/certs/)
-
-## Proyectos destacados
-
-- **[BloodHound Parser](https://github.com/mrflippermen/BloodHound-Parser)** analiza relaciones de permisos en Active Directory para priorizar riesgos de identidad.
-- **[SIEM Lab](https://github.com/mrflippermen/siem-attack-lab)** reúne una aplicación de prueba y un SIEM en Docker para estudiar qué eventos quedan registrados. [Leer el caso](https://mrflippermen.github.io/es/writeups/2026-09-24-siem-attack-lab-blue-team/).
-- **[CyberRisk 360](https://github.com/mrflippermen/proyecto-integrador-grc360)** permite evaluar y documentar riesgos de seguridad con referencias a ISO 27001 y 27005.
+**[CyberRisk 360](https://github.com/mrflippermen/proyecto-integrador-grc360)** &nbsp; `Flask` `Astro`<br>
+Desarrollé esta [aplicación web](https://mrflippermen.github.io/proyecto-integrador-grc360/) en la UDLA para comparar el riesgo de un activo antes y después de aplicar un control.
 
 [Todos los repositorios →](https://github.com/mrflippermen?tab=repositories)
 
+## <img src="assets/02.svg" width="49" alt=""> Competencias
+
+<a href="https://app.hackthebox.com/users/2117389"><img align="right" width="112" src="assets/htb-2026.webp" alt="FLIPPERMEN, Top 19 mundial de Hack The Box en diciembre de 2026"></a>
+
+**[Hack The Box](https://app.hackthebox.com/users/2117389)** · Grandmaster<br>
+En diciembre de 2026 llegué al **primer puesto en Ecuador** y al **Top 19 mundial**. Completé las [6 Fortresses](https://mrflippermen.github.io/es/certs/#fortresses) y [6 Pro Labs](https://mrflippermen.github.io/es/certs/#pro-labs).
+
+**[CyberFlippers](https://mrflippermen.github.io/es/cyberflipper/)** · Capitán<br>
+Lidero un equipo ecuatoriano de diez personas. En la **UDLA** acompaño a estudiantes en su primer CTF. Con mi equipo universitario logré el **Top 6 mundial** en el University CTF 2025.
+
+**[Paper Ghost](https://mrflippermen.github.io/es/writeups/2026-09-18-holmes2026-s04-paper-ghost/)** · Holmes CTF 2026<br>
+¿Qué pasó entre la conexión de una memoria USB y la salida de 172 MB de datos? Reconstruí la secuencia con los registros de Windows.
+
 ---
 
-**Charlas y colaboraciones** · [Correo](mailto:esteban.jimenez.rivera@udla.edu.ec) · [LinkedIn](https://linkedin.com/in/esteban-jimenez-994868249/) · [Trayectoria](https://mrflippermen.github.io/es/about/)
+**Charlas y colaboraciones**<br>
+[Correo](mailto:esteban.jimenez.rivera@udla.edu.ec) · [LinkedIn](https://linkedin.com/in/esteban-jimenez-994868249/) · [Portafolio](https://mrflippermen.github.io/es/)
