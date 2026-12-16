@@ -1,6 +1,10 @@
 <picture>
   <source media="(max-width: 540px)" srcset="assets/mobile.svg">
   <img src="assets/profile.svg" width="100%" alt="FLIPPERMEN — Esteban Jiménez, Red Team en Quito, Ecuador. Active Directory, web y APIs.">
+</picture><br>
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/tools-mobile.svg">
+  <img width="100%" src="assets/tools.svg" alt="Hack The Box, Caido, Burp Suite, Python, Docker y Elastic">
 </picture>
 <br><br>
 
@@ -12,7 +16,7 @@ En **Telefónica Ecuador** evalué APIs REST y SOAP. Después, en **Libélula So
 
 [Trayectoria](https://mrflippermen.github.io/es/about/) · [Writeups](https://mrflippermen.github.io/es/writeups/) · [Credenciales](https://mrflippermen.github.io/es/certs/) · [English](https://mrflippermen.github.io/en/)
 
-## <img src="assets/01.svg" width="49" alt=""> Proyectos
+## <img src="assets/01.svg" height="31" alt="Proyectos">
 
 **[BloodHound Parser](https://github.com/mrflippermen/BloodHound-Parser)** &nbsp; `Python` `AD`<br>
 Para revisar qué permisos hereda una cuenta de sus grupos, escribí un analizador que funciona sin conexión. Todo cabe en un archivo de Python.
@@ -25,7 +29,7 @@ Desarrollé esta [aplicación web](https://mrflippermen.github.io/proyecto-integ
 
 [Todos los repositorios →](https://github.com/mrflippermen?tab=repositories)
 
-## <img src="assets/02.svg" width="49" alt=""> Competencias
+## <img src="assets/02.svg" height="31" alt="Competencias">
 
 <a href="https://app.hackthebox.com/users/2117389"><img align="right" width="112" src="assets/htb-2026.webp" alt="FLIPPERMEN, Top 19 mundial de Hack The Box en diciembre de 2026"></a>
 

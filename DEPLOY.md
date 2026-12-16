@@ -29,3 +29,18 @@ Las imágenes proceden del [portafolio de Esteban Jiménez](https://mrflippermen
 - [Emblema de diciembre de 2026](https://mrflippermen.github.io/_art/4e92e2d48aa1de38.webp) en `assets/htb-2026.webp`. Se muestra directamente en el README.
 
 El puesto de Hack The Box es un logro fechado. Al actualizarlo, cambia la fecha, el texto, el emblema y su descripción alternativa juntos. Los archivos anteriores `banner.gif`, `dark.svg`, `light.svg` y `assets/portrait-src.png` se conservan por compatibilidad. El perfil ya no los carga.
+
+## Avatar y tipografía
+
+El [avatar del delfín](assets/FLIPPERMEN.jpg) es un JPEG cuadrado de 1254 px. Se puede usar en [los ajustes del perfil](https://github.com/settings/profile). Es independiente del README y no se descarga cuando alguien lee el perfil.
+
+Los encabezados de proyectos y competencias viven en `assets/01.svg` y `assets/02.svg`. La franja de herramientas está en `assets/tools.svg` y `assets/tools-mobile.svg`. El README selecciona la versión de dos filas hasta 650 px. Los cuatro SVG son autónomos, con texto convertido en trazados e iconos incrustados. Si cambias un título o una herramienta, actualiza el texto alternativo en el README. El generador de la portada solo modifica `profile.svg` y `mobile.svg`.
+
+### Créditos
+
+- [Barlow Condensed ExtraBold Italic](https://github.com/google/fonts/tree/main/ofl/barlowcondensed) de Jeremy Tribby y colaboradores. [Licencia SIL OFL](design/licenses/Barlow-OFL.txt).
+- [Simple Icons](https://github.com/simple-icons/simple-icons) para Hack The Box y Burp Suite. El icono clásico de Docker procede de [v13.21.0](https://github.com/simple-icons/simple-icons/blob/13.21.0/icons/docker.svg). [CC0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md).
+- [Caido](https://caido.io/images/logo.color.96.webp) para su emblema.
+- [Devicon](https://github.com/devicons/devicon) para Python y Elasticsearch. [Licencia MIT](design/licenses/Devicon-MIT.txt).
+
+Las marcas identifican plataformas y herramientas. Pertenecen a sus respectivos titulares.
