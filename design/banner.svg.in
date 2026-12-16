@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     class="@layout@" viewBox="0 0 @width@ 420" width="@width@" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">FLIPPERMEN · Esteban Jiménez</title>
+  <desc id="desc">Red Team · Active Directory, Web y APIs · Quito, Ecuador</desc>
+  <style>
+    text { font-family: 'Liberation Mono', Consolas, monospace; font-weight: bold; fill: #f7efd9 }
+    .lime { fill: #d2fa29 }
+    .ink { fill: #101012 }
+    .pink { fill: #ff2862 }
+    .mobile .art { transform: translateX(-245px) }
+    .mobile .name { transform: translate(20px,40px) scale(1.09) }
+    .mobile #place, .mobile #rule, .mobile .flash { display: none }
+    .mobile #subjects, .profile #speed { display: none }
+    .mobile .specialty { transform: translate(36px,298px) scale(1.35) }
+    .mobile .wordmark { transform: translate(43px,144px) skewX(-10deg) scale(.63,1.03) }
+    @media (prefers-reduced-motion: no-preference) {
+      .orbit { transform-origin: 956px 251px; animation: revolve 38s linear infinite }
+      .signal { animation: send 6s ease-in-out infinite }
+      .flash { animation: pulse 4s ease-in-out infinite }
+    }
+    @keyframes revolve { to { transform: rotate(360deg) } }
+    @keyframes send { 0%,12% {stroke-dashoffset: 105} 85%,100% {stroke-dashoffset: -571} }
+    @keyframes pulse { 0%,100% {opacity: 1} 50% {opacity: .45} }
+  </style>
+  <defs>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#faf4d8"/>
+    </pattern>
+    <pattern id="inkDots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".8" fill="#101012"/>
+    </pattern>
+    <pattern id="stripes" width="10" height="10" patternTransform="skewX(-30)" patternUnits="userSpaceOnUse">
+      <rect width="5" height="10" fill="#ff2862"/>
+    </pattern>
+    <clipPath id="cut">
+      <!-- Silhouette in original portrait coordinates (480 × 720). -->
+      <path d="M55 550L65 452Q71 442 74 417Q90 383 115 372L174 344L198 332L198 314
+        Q185 306 178 288Q162 286 160 267Q149 235 159 246L144 203Q138 173 158 150
+        Q168 134 193 129L210 121Q237 120 259 133Q291 154 291 211
+        Q305 191 308 228Q310 247 290 257Q292 298 298 314Q315 313 321 324
+        Q368 345 391 344Q422 356 440 381L459 488L470 550Z"/>
+    </clipPath>
+    <filter id="print" color-interpolation-filters="sRGB">
+      <feColorMatrix values=".34 .88 .12 0 -.17  .33 .86 .11 0 -.17  .29 .77 .10 0 -.14  0 0 0 1 0"/>
+    </filter>
+    <clipPath id="disc"><circle cx="956" cy="251" r="202"/></clipPath>
+    <!-- Custom wordmark. Keep the counters open when scaled down. -->
+    <path id="F" d="M0 0H62V22H26V42H55V64H26V108H0Z"/>
+    <path id="L" d="M0 0H26V85H58V108H0Z"/>
+    <path id="I" d="M0 0H26V108H0Z"/>
+    <path id="P" d="M0 0H53L66 13V57L53 70H26V108H0ZM26 21V49H40V21Z"/>
+    <path id="E" d="M0 0H62V22H26V42H56V63H26V86H62V108H0Z"/>
+    <path id="R" d="M0 0H54L67 13V50L55 62L69 108H42L31 68H26V108H0ZM26 21V47H41V21Z"/>
+    <path id="M" d="M0 0H31L42 47L54 0H85V108H61V54L50 94H34L24 54V108H0Z"/>
+    <path id="N" d="M0 0H25L46 53V0H70V108H45L24 55V108H0Z"/>
+  </defs>
+  <path class="ink" d="M0 0H1200V420H0Z"/>
+  <g class="art">
+    <path fill="url(#dots)" opacity=".14" d="M610 0H1200V420H488L690 318L1172 130L875 183Z"/>
+    <path fill="url(#stripes)" d="M1060 0H1200V60L1080 125H1000ZM617 420L811 311L895 420Z"/>
+    <path class="pink" d="M663 389L1200 90V170ZM794 388L1200 232V275Z"/>
+    <circle class="lime" cx="956" cy="251" r="202"/>
+    <g clip-path="url(#disc)" stroke="#101012" stroke-width="1.6" fill="none" opacity=".62">
+      <ellipse cx="956" cy="251" rx="150" ry="202"/>
+      <ellipse cx="956" cy="251" rx="77" ry="202"/>
+      <path d="M956 45V460M750 251H1162M750 190H1162M750 312H1162M750 134H1162M750 90H1162M750 368H1162"/>
+    </g>
+    <g class="orbit" stroke="#d2fa29" fill="none">
+      <circle cx="956" cy="251" r="216" stroke-width="8" stroke-dasharray="2 12.137"/>
+      <circle cx="956" cy="251" r="222" stroke-width="2" stroke-dasharray="121 190 5 30 5 346.43"/>
+      <circle cx="1113" cy="94" r="7" class="lime"/>
+      <circle cx="799" cy="408" r="7" class="lime"/>
+    </g>
+    <g transform="translate(705 -105) scale(1.115)" clip-path="url(#cut)">
+      <image width="480" height="720" filter="url(#print)" xlink:href="@portrait@"/>
+      <rect width="480" height="720" fill="url(#inkDots)" opacity=".24"/>
+    </g>
+  </g>
+  <g class="name" transform="translate(53 47)">
+    <image style="mix-blend-mode:screen" width="64" height="64" xlink:href="@logo@"/>
+    <text x="84" y="42" font-size="30" letter-spacing="2">ESTEBAN JIMÉNEZ</text>
+    <text id="place" x="424" y="40" class="lime" font-size="21" letter-spacing="2">/ QUITO, EC</text>
+  </g>
+  <g class="wordmark" fill="#f7efd9" fill-rule="evenodd" transform="translate(75 138) skewX(-10) scale(.94 1.12)">
+    <use xlink:href="#F"/>
+    <use xlink:href="#L" x="67"/>
+    <use xlink:href="#I" x="130"/>
+    <use xlink:href="#P" x="163"/>
+    <use xlink:href="#P" x="235"/>
+    <use xlink:href="#E" x="307"/>
+    <use xlink:href="#R" x="375"/>
+    <use xlink:href="#M" x="450"/>
+    <use xlink:href="#E" x="542"/>
+    <use xlink:href="#N" x="610"/>
+  </g>
+  <g class="specialty" transform="translate(60 295)">
+    <path class="lime" d="M0 0H183L174 47H-9Z"/>
+    <text x="87" y="33" text-anchor="middle" font-size="30" letter-spacing="1.7" class="ink">RED TEAM</text>
+    <text id="subjects" x="208" y="32" font-size="25" letter-spacing=".3">Active Directory · Web · APIs</text>
+    <path id="speed" fill="url(#stripes)" d="M208 0H304L278 47H182Z"/>
+    <g id="rule">
+      <path d="M-6 82H561" stroke="#595754" stroke-width="2"/>
+      <path class="signal" d="M-6 82H561" stroke="#d2fa29" stroke-width="3" stroke-dasharray="96 720"/>
+      <path fill="url(#stripes)" d="M584 74H655L645 90H574Z"/>
+    </g>
+  </g>
+  <path class="flash" stroke="#f7efd9" stroke-width="3" d="M727 50h24m-12 -12v24M1142 357h24m-12 -12v24"/>
+</svg>
