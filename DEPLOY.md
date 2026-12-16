@@ -34,7 +34,7 @@ El puesto de Hack The Box es un logro fechado. Al actualizarlo, cambia la fecha,
 
 El [avatar del delfín](assets/FLIPPERMEN.jpg) es un JPEG cuadrado de 1254 px. Se puede usar en [los ajustes del perfil](https://github.com/settings/profile). Es independiente del README y no se descarga cuando alguien lee el perfil.
 
-Los encabezados de proyectos y competencias viven en `assets/01.svg` y `assets/02.svg`. La franja de herramientas está en `assets/tools.svg` y `assets/tools-mobile.svg`. El README selecciona la versión de dos filas hasta 650 px. Los cuatro SVG son autónomos, con texto convertido en trazados e iconos incrustados. Si cambias un título o una herramienta, actualiza el texto alternativo en el README. El generador de la portada solo modifica `profile.svg` y `mobile.svg`.
+Los encabezados de proyectos y competencias viven en `assets/proyectos.svg` y `assets/competencias.svg`. La franja de herramientas está en `assets/tools.svg` y `assets/tools-mobile.svg`. El README selecciona la versión de dos filas hasta 650 px. Los cuatro SVG son autónomos, con texto convertido en trazados e iconos incrustados. Si cambias un título o una herramienta, actualiza el texto alternativo en el README. El generador de la portada solo modifica `profile.svg` y `mobile.svg`.
 
 ### Créditos
 
